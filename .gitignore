@@ -1,0 +1,20 @@
+# Gradle
+.gradle/
+build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# 签名文件
+*.jks
+*.keystore
+signing/
+
+# 其他
+*.log
+captures/
+.externalNativeBuild/
+.cxx/

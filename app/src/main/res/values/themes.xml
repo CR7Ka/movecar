@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Tingche" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/red</item>
+    </style>
+    <style name="Theme.Tingche.Fullscreen" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:statusBarColor">@color/red</item>
+        <item name="android:windowBackground">@color/red</item>
+    </style>
+</resources>
