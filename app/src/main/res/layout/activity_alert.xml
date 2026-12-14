@@ -3,41 +3,70 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:gravity="center"
-    android:background="@color/red"
+    android:gravity="center_horizontal"
+    android:background="@drawable/bg_alert_bg"
     android:padding="24dp">
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="🚨 交警挪车提醒"
-        android:textColor="#FFFFFF"
-        android:textSize="30sp"
+        android:layout_marginTop="32dp"
+        android:text="🚨"
+        android:textSize="72sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="交警挪车提醒"
+        android:textColor="@color/white"
+        android:textSize="32sp"
         android:textStyle="bold" />
 
     <TextView
-        android:id="@+id/tv_sender"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
-        android:textColor="#FFFFFF"
+        android:layout_marginTop="8dp"
+        android:text="您的车辆可能违停，请尽快驶离"
+        android:textColor="#E6FFFFFF"
         android:textSize="17sp" />
 
-    <TextView
-        android:id="@+id/tv_body"
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="12dp"
-        android:gravity="center"
-        android:textColor="#FFEBEE"
-        android:textSize="16sp" />
+        android:layout_marginTop="32dp"
+        android:orientation="vertical"
+        android:background="@drawable/bg_alert_card"
+        android:padding="18dp">
+
+        <TextView
+            android:id="@+id/tv_sender"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textColor="#F2FFFFFF"
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp" />
+    </LinearLayout>
 
     <Button
         android:id="@+id/btn_stop"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="48dp"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/bg_btn_stop"
+        android:stateListAnimator="@null"
         android:text="我已收到，停止响铃"
+        android:textAllCaps="false"
+        android:textColor="@color/red"
         android:textSize="20sp"
-        android:textColor="@color/red" />
+        android:textStyle="bold" />
 </LinearLayout>
