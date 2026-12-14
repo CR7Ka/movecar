@@ -34,14 +34,31 @@ jobs:
           unzip -q gradle.zip
           echo "$PWD/gradle-8.7/bin" >> "$GITHUB_PATH"
 
-      - name: Build debug APK
+      - name: Restore signing keystore
+        id: cache-keystore
+        uses: actions/cache@v4
+        with:
+          path: keystore.jks
+          key: signing-keystore-v1
+
+      - name: Generate keystore (if missing)
+        if: steps.cache-keystore.outputs.cache-hit != 'true'
+        run: |
+          keytool -genkeypair -v \
+            -keystore keystore.jks \
+            -alias movecar \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass movecar123 -keypass movecar123 \
+            -dname "CN=MoveCar,OU=MoveCar,O=MoveCar,L=Xian,ST=Shaanxi,C=CN"
+
+      - name: Build release APK
         env:
           ANDROID_HOME: /usr/local/lib/android/sdk
           ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
-        run: gradle assembleDebug --no-daemon
+        run: gradle assembleRelease --no-daemon
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: tingche-alert-apk
-          path: app/build/outputs/apk/debug/*.apk
+          name: movecar-release-apk
+          path: app/build/outputs/apk/release/*.apk

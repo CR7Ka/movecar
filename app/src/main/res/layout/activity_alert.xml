@@ -66,7 +66,7 @@
         android:stateListAnimator="@null"
         android:text="我已收到，停止响铃"
         android:textAllCaps="false"
-        android:textColor="@color/red"
+        android:textColor="@color/alert"
         android:textSize="20sp"
         android:textStyle="bold" />
 </LinearLayout>

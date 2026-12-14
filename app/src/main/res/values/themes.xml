@@ -1,16 +1,16 @@
 <resources>
     <style name="Theme.Tingche" parent="android:Theme.Material.Light.NoActionBar">
-        <item name="android:statusBarColor">@color/red_dark</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
         <item name="android:windowBackground">@color/page_bg</item>
-        <item name="android:colorPrimary">@color/red</item>
-        <item name="android:colorAccent">@color/red</item>
-        <item name="android:colorControlActivated">@color/red</item>
+        <item name="android:colorPrimary">@color/primary</item>
+        <item name="android:colorAccent">@color/primary</item>
+        <item name="android:colorControlActivated">@color/primary</item>
         <item name="android:colorControlNormal">@color/divider</item>
     </style>
     <style name="Theme.Tingche.Fullscreen" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:windowFullscreen">true</item>
-        <item name="android:statusBarColor">@color/red_deep</item>
-        <item name="android:windowBackground">@color/red</item>
+        <item name="android:statusBarColor">@color/alert_deep</item>
+        <item name="android:windowBackground">@color/alert</item>
         <item name="android:colorControlActivated">@color/white</item>
     </style>
 </resources>
